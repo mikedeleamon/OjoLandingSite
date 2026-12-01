@@ -117,7 +117,7 @@ const categories = [
       },
       {
         q: "Can notifications follow me when I travel?",
-        a: "Yes, if you choose. By default your morning brief, widgets, and alerts describe wherever you last opened OJO. If you allow \"Always\" location access, OJO updates them for where you are — iOS wakes the app when you've moved roughly 5 miles (8 km), and OJO reads your location once, rounded to about 1 km, rather than tracking you continuously. You can turn this off any time by setting OJO's location access to \"While Using\" in your device Settings.",
+        a: "Yes, if you choose. By default your morning brief, widgets, and alerts describe wherever you last opened OJO. If you allow \"Always\" location access, OJO updates them for where you are — iOS wakes the app when you've moved roughly 15 miles (25 km), and OJO reads your location once, rounded to about 1 km, rather than tracking you continuously. Between moves, background refreshes reuse the last location instead of reading it again. You can turn this off any time by setting OJO's location access to \"While Using\" in your device Settings.",
       },
       {
         q: "How do I turn notifications on or off?",

@@ -43,7 +43,7 @@ const features = [
         icon: SparkleIcon,
         title: 'Smart outfit suggestions',
         description:
-            "OJO scores every outfit across fabric, color harmony, formality, and your personal style, then matches it to today's forecast — temperature, feels-like, humidity, wind — using pieces you actually own. Switch occasions (Work, Date, Outdoor) and it re-ranks instantly.",
+            "OJO scores every outfit across fabric, color harmony, formality, and your personal style, then matches it to today's forecast — temperature, feels-like, humidity, wind — using pieces you actually own. Switch occasions (Work, Date, Outdoor) and it re-ranks instantly. Share today's fit to Instagram Stories as a sticker you can move, resize and rotate.",
     },
     {
         icon: SwapIcon,
@@ -55,7 +55,7 @@ const features = [
         icon: CloudIcon,
         title: 'Weather you can see',
         description:
-            "Powered by Apple WeatherKit. OJO knows when the morning is cold but the afternoon warms up, and layers accordingly — and the outfit card itself reacts to the sky: rain beads on the glass, frost creeps in from the corners, heat shimmers above 90°.",
+            "Powered by Apple WeatherKit. OJO knows when the morning is cold but the afternoon warms up, and layers accordingly — and the outfit card itself reacts to the sky: rain beads on the glass, frost creeps in from the corners, heat shimmers above 90°. When rain is about to start or stop, the Now tile opens a minute-by-minute chart of the next hour.",
     },
     {
         icon: MicIcon,
@@ -67,13 +67,13 @@ const features = [
         icon: HangerIcon,
         title: 'Your closet, organized',
         description:
-            "Add pieces by type, color, and fabric — or just snap a photo and OJO's on-device ML identifies the garment. Your images never leave your phone during recognition. Keep separate closets for seasons, travel, or work; Ojo Pro lifts the free limits on pieces and closets.",
+            "Add pieces by type, color, and fabric — or just snap a photo and OJO's on-device ML identifies the garment. Your images never leave your phone during recognition. Rapid capture keeps the camera open so you can shoot piece after piece, or import up to 20 photos at once, and a progress meter shows how many outfits your closet can already make. Keep separate closets for seasons, travel, or work; Ojo Pro lifts the free limits on pieces and closets.",
     },
     {
         icon: LayersIcon,
         title: 'Layering intelligence',
         description:
-            'On days with big temperature swings, OJO flags exactly which layers you can shed mid-day — with confidence scores and timing.',
+            'On days with big temperature swings, OJO flags exactly which layers you can shed mid-day — with timing, and the feels-like temperature and gusts beside each step.',
     },
     {
         icon: FingerprintIcon,
@@ -91,7 +91,7 @@ const features = [
         icon: HistoryIcon,
         title: 'Wear Calendar',
         description:
-            "Every outfit you log lands on your Wear Calendar: your streaks, a 26-week strip in the colors you wore, and month grids of outfit collages. Tap any day to see exactly what you had on. It syncs across devices, so your history survives a reinstall.",
+            "Wore something other than OJO's pick? Swap in pieces from your closet, or snap the ones you have on. Every outfit you log lands on your Wear Calendar: your streaks, a 26-week strip in the colors you wore, and month grids of outfit collages. Tap any day to see exactly what you had on. It syncs across devices, so your history survives a reinstall.",
     },
     {
         icon: SuitcaseIcon,
@@ -127,7 +127,7 @@ const features = [
         icon: SearchIcon,
         title: 'Wardrobe gap detection',
         description:
-            "OJO notices what your closet is missing for the weather you actually live in — no rain layer, nothing warm enough for next week — and tells you before you're caught out.",
+            "OJO notices what your closet is missing for the weather you actually live in — no rain layer, nothing warm enough for next week — and tells you before you're caught out. Already own one? Snap it and it joins your closet.",
     },
 ];
 

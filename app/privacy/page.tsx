@@ -121,14 +121,18 @@ export default function PrivacyPolicyPage() {
                             </strong>{' '}
                             — if you allow "Always" location access from the
                             App's notification settings, iOS wakes the App when
-                            your device moves roughly 8 km (5 miles) from where
-                            it last was, and the App may also refresh in the
-                            background from time to time. Each time, the App
-                            reads your location once, updates your widgets,
-                            morning brief and weather alerts for where you are,
-                            and sends us the same rounded (about 1 km) location
-                            described above, replacing the previous one. It does
-                            not follow your movements continuously. You can turn
+                            your device moves roughly 25 km (15 miles) from where
+                            it last was. Each time, the App reads your location
+                            once, updates your widgets, morning brief and weather
+                            alerts for where you are, and sends us the same
+                            rounded (about 1 km) location described above,
+                            replacing the previous one. The App may also refresh
+                            in the background from time to time. The first such
+                            refresh after a move reads your location once more,
+                            to see where you ended up; the others reuse the last
+                            location it read, without reading it again, and may
+                            resend it to us so it stays current. It does not
+                            follow your movements continuously. You can turn
                             it off at any time by setting the App's location
                             access to "While Using" in your device settings
                         </li>

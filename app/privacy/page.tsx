@@ -116,8 +116,8 @@ export default function PrivacyPolicyPage() {
                         </li>
                         <li>
                             <strong style={{ color: 'white' }}>
-                                Background location (optional, off unless you
-                                turn it on)
+                                Background location (iPhone only, optional, off
+                                unless you turn it on)
                             </strong>{' '}
                             — if you allow "Always" location access from the
                             App's notification settings, iOS wakes the App when
@@ -134,7 +134,9 @@ export default function PrivacyPolicyPage() {
                             resend it to us so it stays current. It does not
                             follow your movements continuously. You can turn
                             it off at any time by setting the App's location
-                            access to "While Using" in your device settings
+                            access to "While Using" in your device settings. The
+                            Android version of the App does not ask for
+                            background location
                         </li>
                         <li>
                             <strong style={{ color: 'white' }}>
@@ -331,7 +333,11 @@ export default function PrivacyPolicyPage() {
                             </strong>{' '}
                             — receives your device push token (and the contents
                             of the notifications you have enabled) so it can
-                            deliver them to your device.
+                            deliver them to your device. Expo hands each
+                            notification to Apple Push Notification service on
+                            iPhone, or to Google's Firebase Cloud Messaging on
+                            Android, which receive the same token and
+                            notification contents for delivery only.
                         </li>
                         <li>
                             <strong style={{ color: 'white' }}>
@@ -398,6 +404,17 @@ export default function PrivacyPolicyPage() {
                             entirely by Apple's or Google's own purchase system
                             and never pass through our servers or RevenueCat.
                         </li>
+                        <li>
+                            <strong style={{ color: 'white' }}>
+                                Apple App Store and Google Play billing
+                            </strong>{' '}
+                            — Ojo Pro is bought, billed, renewed and cancelled
+                            through your Apple ID on iPhone or your Google Play
+                            account on Android, under Apple's or Google's own
+                            terms and privacy policy. We learn only whether your
+                            subscription is active and its purchase history,
+                            through RevenueCat.
+                        </li>
                     </ul>
 
                     <h3>5.1 Shopping Links</h3>
@@ -424,7 +441,10 @@ export default function PrivacyPolicyPage() {
                                 Service providers:
                             </strong>{' '}
                             Third-party vendors (MongoDB Atlas, Cloudflare R2,
-                            Apple WeatherKit, Expo Push, Resend, and — if you
+                            Apple WeatherKit, Expo Push with Apple Push
+                            Notification service and Google Firebase Cloud
+                            Messaging, Resend, Open-Meteo, Sentry, RevenueCat,
+                            Apple App Store or Google Play billing, and — if you
                             sign in with Apple or Google — Apple or Google)
                             acting on our behalf under their published privacy
                             and security terms.

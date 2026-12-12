@@ -5,7 +5,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { MenuIcon, CloseIcon } from '@/components/icons';
-import { APP_NAME, NAV_LINKS } from '@/lib/constants';
+import { NAV_LINKS } from '@/lib/constants';
+import { isNomwheelPath } from '@/components/FooterSwitch';
 
 export default function Nav() {
     const [scrolled, setScrolled] = useState(false);
@@ -22,10 +23,21 @@ export default function Nav() {
         setOpen(false);
     }, [pathname]);
 
+    // Under /nomwheel the nav wears Nomwheel's Gumball theme: ink on lavender.
+    const nw = isNomwheelPath(pathname);
+
+    // A section link (Nomwheel) stays lit on its sub-pages; Home only on "/".
+    const isActive = (href: string) =>
+        href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
+
     return (
         <header
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-                scrolled ? 'glass' : 'bg-transparent'
+                nw
+                    ? `font-nw ${scrolled ? 'bg-nw-surface border-b-[3px] border-nw-ink' : 'bg-transparent border-b-[3px] border-transparent'}`
+                    : scrolled
+                      ? 'glass'
+                      : 'bg-transparent'
             }`}
         >
             <nav
@@ -43,7 +55,7 @@ export default function Nav() {
                         alt='OJO'
                         width={40}
                         height={40}
-                        className='group-hover:scale-105 transition-transform'
+                        className={`group-hover:scale-105 transition-transform ${nw ? 'brightness-0' : ''}`}
                     />
                 </Link>
 
@@ -53,15 +65,19 @@ export default function Nav() {
                     role='list'
                 >
                     {NAV_LINKS.map((link) => {
-                        const active = pathname === link.href;
+                        const active = isActive(link.href);
                         return (
                             <li key={link.href}>
                                 <Link
                                     href={link.href}
-                                    className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-ojo ${
-                                        active
-                                            ? 'glass text-ink-primary'
-                                            : 'text-ink-secondary hover:glass'
+                                    className={`px-4 py-2 rounded-full text-sm transition-all duration-ojo ${
+                                        nw
+                                            ? `border-[2.5px] text-nw-ink ${
+                                                  active
+                                                      ? 'bg-nw-teal border-nw-ink shadow-nw-sm font-extrabold'
+                                                      : 'border-transparent font-semibold hover:bg-nw-surface hover:border-nw-ink'
+                                              }`
+                                            : `font-medium ${active ? 'glass text-ink-primary' : 'text-ink-secondary hover:glass'}`
                                     }`}
                                 >
                                     {link.label}
@@ -73,7 +89,11 @@ export default function Nav() {
 
                 {/* Mobile menu toggle */}
                 <button
-                    className='md:hidden glass rounded-full p-2 text-ink-primary min-w-[44px] min-h-[44px] flex items-center justify-center'
+                    className={`md:hidden rounded-full p-2 min-w-[44px] min-h-[44px] flex items-center justify-center ${
+                        nw
+                            ? 'bg-nw-surface border-[2.5px] border-nw-ink shadow-nw-sm text-nw-ink'
+                            : 'glass text-ink-primary'
+                    }`}
                     onClick={() => setOpen((v) => !v)}
                     aria-label={open ? 'Close menu' : 'Open menu'}
                     aria-expanded={open}
@@ -87,7 +107,11 @@ export default function Nav() {
             {open && (
                 <div
                     id="mobile-nav-menu"
-                    className='md:hidden glass-strong border-t border-glass-border px-6 py-4'
+                    className={`md:hidden px-6 py-4 ${
+                        nw
+                            ? 'bg-nw-surface border-y-[3px] border-nw-ink'
+                            : 'glass-strong border-t border-glass-border'
+                    }`}
                     role="navigation"
                     aria-label="Mobile navigation"
                 >
@@ -96,15 +120,19 @@ export default function Nav() {
                         role='list'
                     >
                         {NAV_LINKS.map((link) => {
-                            const active = pathname === link.href;
+                            const active = isActive(link.href);
                             return (
                                 <li key={link.href}>
                                     <Link
                                         href={link.href}
-                                        className={`block px-4 py-2.5 rounded-sm text-sm font-medium transition-all ${
-                                            active
-                                                ? 'glass text-ink-primary'
-                                                : 'text-ink-secondary hover:glass'
+                                        className={`block px-4 py-2.5 rounded-sm text-sm transition-all ${
+                                            nw
+                                                ? `text-nw-ink border-[2.5px] ${
+                                                      active
+                                                          ? 'bg-nw-teal border-nw-ink font-extrabold'
+                                                          : 'border-transparent font-semibold hover:border-nw-ink'
+                                                  }`
+                                                : `font-medium ${active ? 'glass text-ink-primary' : 'text-ink-secondary hover:glass'}`
                                         }`}
                                     >
                                         {link.label}

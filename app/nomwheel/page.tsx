@@ -21,9 +21,18 @@ import { NOMWHEEL } from '@/lib/constants';
 // scaled down to /public/nomwheel.
 
 const screens = [
-    { src: '/nomwheel/1-spin.webp', alt: 'The Nomwheel wheel with nine saved spots, ready to spin' },
-    { src: '/nomwheel/2-result.webp', alt: 'A result: Harbor & Vine, with a map, directions and a "Nah, spin again" button' },
-    { src: '/nomwheel/7-themes.webp', alt: 'The theme picker in Settings, with seven looks' },
+    {
+        src: '/nomwheel/1-spin.webp',
+        alt: 'The Nomwheel wheel with nine saved spots, ready to spin',
+    },
+    {
+        src: '/nomwheel/2-result.webp',
+        alt: 'A result: Harbor & Vine, with a map, directions and a "Nah, spin again" button',
+    },
+    {
+        src: '/nomwheel/7-themes.webp',
+        alt: 'The theme picker in Settings, with seven looks',
+    },
 ];
 
 const features = [
@@ -43,7 +52,7 @@ const features = [
         icon: PinIcon,
         title: 'Find something new',
         description:
-            'Add spots from Apple Maps with the address and phone filled in, see how far each one is, or let Surprise me add a place nearby you haven\'t tried. When it lands: directions, call, or order.',
+            "Add spots from Apple Maps with the address and phone filled in, see how far each one is, or let Surprise me add a place nearby you haven't tried. When it lands: directions, call, or order.",
     },
     {
         icon: MicIcon,
@@ -76,11 +85,22 @@ const tiles = [
 ];
 
 const links = [
-    { icon: HeadphonesIcon, label: 'Support', href: '/nomwheel/support', desc: 'Answers and how to reach us' },
-    { icon: ShieldCheckIcon, label: 'Privacy Policy', href: '/nomwheel/privacy', desc: 'Short version: it stays on your phone' },
+    {
+        icon: HeadphonesIcon,
+        label: 'Support',
+        href: '/nomwheel/support',
+        desc: 'Answers and how to reach us',
+    },
+    {
+        icon: ShieldCheckIcon,
+        label: 'Privacy Policy',
+        href: '/nomwheel/privacy',
+        desc: 'Short version: it stays on your phone',
+    },
 ];
 
-const card = 'bg-nw-surface border-[3px] border-nw-ink shadow-nw rounded-[22px]';
+const card =
+    'bg-nw-surface border-[3px] border-nw-ink shadow-nw rounded-[22px]';
 
 function StoreButton() {
     if (NOMWHEEL.appStoreUrl) {
@@ -98,7 +118,7 @@ function StoreButton() {
     }
     return (
         <span className='flex items-center gap-2 bg-nw-yellow text-nw-ink border-[3px] border-nw-ink shadow-nw font-extrabold text-base px-7 py-3.5 rounded-full'>
-            <span className='w-2 h-2 rounded-full bg-nw-ink' aria-hidden='true' />
+            <AppleGlyph size={16} />
             Coming soon to the App Store
         </span>
     );
@@ -164,7 +184,10 @@ export default function NomwheelPage() {
             </section>
 
             {/* ── SCREENSHOTS ── a row on wide screens, a swipeable strip on phones */}
-            <section className='pb-20' aria-label='Screenshots'>
+            <section
+                className='pb-20'
+                aria-label='Screenshots'
+            >
                 <div
                     className='animate-rise max-w-5xl mx-auto px-6 flex md:justify-center gap-6 md:gap-10 overflow-x-auto md:overflow-visible snap-x snap-mandatory pt-2 pb-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'
                     style={{ animationDelay: '0.4s' }}
@@ -173,7 +196,11 @@ export default function NomwheelPage() {
                         <div
                             key={s.src}
                             className={`relative shrink-0 snap-center ${
-                                i === 0 ? 'md:-rotate-3 md:translate-y-4' : i === 1 ? 'md:-translate-y-4' : 'md:rotate-3 md:translate-y-4'
+                                i === 0
+                                    ? 'md:-rotate-3 md:translate-y-4'
+                                    : i === 1
+                                      ? 'md:-translate-y-4'
+                                      : 'md:rotate-3 md:translate-y-4'
                             }`}
                         >
                             <Image
@@ -191,7 +218,10 @@ export default function NomwheelPage() {
             </section>
 
             {/* ── FEATURES ── */}
-            <section className='px-6 py-12' aria-labelledby='nomwheel-features'>
+            <section
+                className='px-6 py-12'
+                aria-labelledby='nomwheel-features'
+            >
                 <div className='max-w-5xl mx-auto'>
                     <Reveal className='text-center mb-14'>
                         <p className='text-nw-coral-ink text-xs font-extrabold uppercase tracking-widest mb-3'>
@@ -209,14 +239,22 @@ export default function NomwheelPage() {
                         {features.map((feature, i) => {
                             const Icon = feature.icon;
                             return (
-                                <Reveal key={feature.title} delay={(i % 3) * 100}>
+                                <Reveal
+                                    key={feature.title}
+                                    delay={(i % 3) * 100}
+                                >
                                     <div className={`${card} p-6 h-full`}>
                                         <div
                                             className={`w-11 h-11 rounded-[14px] border-[2.5px] border-nw-ink flex items-center justify-center mb-4 ${tiles[i % tiles.length]}`}
                                         >
-                                            <Icon size={20} strokeWidth={2.2} />
+                                            <Icon
+                                                size={20}
+                                                strokeWidth={2.2}
+                                            />
                                         </div>
-                                        <h3 className='font-extrabold text-nw-ink text-lg mb-2'>{feature.title}</h3>
+                                        <h3 className='font-extrabold text-nw-ink text-lg mb-2'>
+                                            {feature.title}
+                                        </h3>
                                         <p className='text-nw-muted text-sm font-medium leading-relaxed'>
                                             {feature.description}
                                         </p>
@@ -229,26 +267,41 @@ export default function NomwheelPage() {
             </section>
 
             {/* ── SUPPORT / PRIVACY ── */}
-            <section className='px-6 py-16' aria-label='Support and privacy'>
+            <section
+                className='px-6 py-16'
+                aria-label='Support and privacy'
+            >
                 <div className='max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-5'>
                     {links.map((link, i) => {
                         const Icon = link.icon;
                         return (
-                            <Reveal key={link.href} delay={i * 100}>
+                            <Reveal
+                                key={link.href}
+                                delay={i * 100}
+                            >
                                 <Link
                                     href={link.href}
                                     className={`group flex items-center gap-4 ${card} px-5 py-4 transition-transform duration-150 hover:-translate-y-0.5`}
                                 >
                                     <div
                                         className={`w-10 h-10 rounded-[12px] border-[2.5px] border-nw-ink flex items-center justify-center flex-shrink-0 ${
-                                            i === 0 ? 'bg-nw-teal' : 'bg-nw-yellow'
+                                            i === 0
+                                                ? 'bg-nw-teal'
+                                                : 'bg-nw-yellow'
                                         }`}
                                     >
-                                        <Icon size={18} strokeWidth={2.2} />
+                                        <Icon
+                                            size={18}
+                                            strokeWidth={2.2}
+                                        />
                                     </div>
                                     <div className='flex-1 min-w-0'>
-                                        <p className='font-extrabold text-nw-ink text-base'>{link.label}</p>
-                                        <p className='text-nw-muted text-xs font-medium'>{link.desc}</p>
+                                        <p className='font-extrabold text-nw-ink text-base'>
+                                            {link.label}
+                                        </p>
+                                        <p className='text-nw-muted text-xs font-medium'>
+                                            {link.desc}
+                                        </p>
                                     </div>
                                     <ChevronRightIcon
                                         size={18}

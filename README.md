@@ -11,6 +11,11 @@ Marketing and legal website for the OJO mobile app. Built with Next.js 14, TypeS
 | `/terms` | Terms of Service |
 | `/delete-account` | Account deletion instructions |
 | `/support` | FAQ accordion + contact |
+| `/nomwheel` | Nomwheel (Ojo Studio's second app): overview |
+| `/nomwheel/support` | Nomwheel FAQ + contact (its App Store Support URL) |
+| `/nomwheel/privacy` | Nomwheel privacy policy (its App Store Privacy Policy URL) |
+
+Nomwheel's settings (App Store link, policy date) are the `NOMWHEEL` object in `lib/constants.ts`; its images are in `public/nomwheel/`.
 
 ## Getting Started
 

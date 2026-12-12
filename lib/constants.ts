@@ -16,6 +16,26 @@ export const NAV_LINKS = [
   { label: "Support", href: "/support" },
   { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "/terms" },
+  { label: "Nomwheel", href: "/nomwheel" },
+];
+
+/** Nomwheel, Ojo Studio's second app. Its pages live under /nomwheel. */
+export const NOMWHEEL = {
+  name: "Nomwheel",
+  tagline: "Spin to pick where to eat.",
+  /** Same studio inbox as OJO; the mail subject says which app it's about. */
+  supportEmail: SUPPORT_EMAIL,
+  /** Set to the App Store link once Nomwheel is live; until then the pages say "Coming soon". */
+  appStoreUrl: null as string | null,
+  /** Matches docs/app-store/privacy-policy.md in the Nomwheel repo. */
+  privacyEffectiveDate: "December 11, 2026",
+  url: "https://ojoapp.io/nomwheel",
+};
+
+export const NOMWHEEL_LINKS = [
+  { label: "Overview", href: "/nomwheel" },
+  { label: "Support", href: "/nomwheel/support" },
+  { label: "Privacy", href: "/nomwheel/privacy" },
 ];
 
 export const FOOTER_LEGAL_LINKS = [

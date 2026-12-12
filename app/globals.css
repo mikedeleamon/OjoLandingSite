@@ -185,3 +185,46 @@ body {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+/* ── Nomwheel (Gumball theme) ──────────────────────────────────────────────
+   Pages under /nomwheel wrap their content in .nw-root (app/nomwheel/layout).
+   :has() lets the shared chrome outside that wrapper follow along: the page
+   behind an overscroll, and focus rings that read on lavender. */
+html:has(.nw-root) {
+  background: #E8DEFF;
+}
+html:has(.nw-root) ::-webkit-scrollbar-track {
+  background: #E8DEFF;
+}
+html:has(.nw-root) ::-webkit-scrollbar-thumb {
+  background: #111111;
+}
+html:has(.nw-root) *:focus-visible {
+  outline: 3px solid #111111;
+  box-shadow: 0 0 0 6px #FFD93D;
+}
+
+.nw-prose h2 {
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #111111;
+  margin-top: 2rem;
+  margin-bottom: 0.6rem;
+}
+.nw-prose p {
+  color: #463C5E;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+  font-size: 0.9375rem;
+}
+.nw-prose strong {
+  color: #111111;
+}
+.nw-prose a {
+  color: #A8201A;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}

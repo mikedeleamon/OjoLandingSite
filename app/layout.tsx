@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
-import { Outfit, DM_Serif_Display } from 'next/font/google';
+import { Outfit, DM_Serif_Display, Bricolage_Grotesque } from 'next/font/google';
 import './globals.css';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
+import NomwheelFooter from '@/components/NomwheelFooter';
+import FooterSwitch from '@/components/FooterSwitch';
 import GradientBackground from '@/components/GradientBackground';
 import { APP_DESCRIPTION } from '@/lib/constants';
 import { SKY_BOOT_SCRIPT } from '@/lib/skyBoot';
@@ -28,6 +30,16 @@ const outfit = Outfit({
     subsets: ['latin'],
     variable: '--font-outfit',
     display: 'swap',
+});
+
+// Nomwheel's face (its Gumball theme), used only under /nomwheel. Not
+// preloaded, so OJO's pages never download it.
+const bricolage = Bricolage_Grotesque({
+    subsets: ['latin'],
+    variable: '--font-bricolage',
+    display: 'swap',
+    weight: ['500', '700', '800'],
+    preload: false,
 });
 
 export const metadata: Metadata = {
@@ -92,7 +104,7 @@ export default function RootLayout({
     return (
         <html
             lang='en'
-            className={`${outfit.variable} ${dmSerif.variable}`}
+            className={`${outfit.variable} ${dmSerif.variable} ${bricolage.variable}`}
             // The sky boot script sets CSS variables on <html> before React
             // hydrates; that style attribute is expected, not a mismatch.
             suppressHydrationWarning
@@ -145,7 +157,8 @@ export default function RootLayout({
                 >
                     {children}
                 </main>
-                <Footer />
+                {/* Nomwheel's pages get its own footer; see components/FooterSwitch. */}
+                <FooterSwitch ojo={<Footer />} nomwheel={<NomwheelFooter />} />
             </body>
         </html>
     );

@@ -22,6 +22,8 @@ const config: Config = {
         display: ["var(--font-dm-serif)", "Georgia", "serif"],
         // App: fonts.body — Outfit. Everything else, and the site default.
         outfit: ["var(--font-outfit)", "sans-serif"],
+        // Nomwheel pages only: Bricolage Grotesque, as on its Gumball theme.
+        nw: ["var(--font-bricolage)", "system-ui", "sans-serif"],
       },
       colors: {
         // Text hierarchy — app: textPrimary / textSecondary / textMuted
@@ -40,6 +42,23 @@ const config: Config = {
         // The logo's mint→leaf, kept for accents. Not a page background.
         mint: "#4FEEC3",
         leaf: "#65BA02",
+        // Nomwheel's Gumball theme (light), from src/theme/themes.ts in its repo.
+        nw: {
+          bg: "#E8DEFF",
+          surface: "#FFFFFF",
+          alt: "#F4EFFF",
+          ink: "#111111",
+          muted: "#463C5E",
+          border: "#C9BCEB",
+          coral: "#FF6B6B",
+          "coral-ink": "#A8201A",
+          "coral-soft": "#FFE1E1",
+          yellow: "#FFD93D",
+          teal: "#4ECDC4",
+          purple: "#6C5CE7",
+          pink: "#FF9FF3",
+          mint: "#1DD1A1",
+        },
       },
       borderRadius: {
         sm: px(radius.sm),      // 10
@@ -58,6 +77,10 @@ const config: Config = {
       },
       boxShadow: {
         glass: glassShadow,
+        // Gumball's hard offset shadows.
+        nw: "4px 4px 0 #111111",
+        "nw-sm": "2px 2px 0 #111111",
+        "nw-lg": "6px 6px 0 #111111",
       },
       transitionTimingFunction: {
         ojo: animation.easing,

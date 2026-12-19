@@ -27,11 +27,11 @@ const screens = [
     },
     {
         src: '/nomwheel/2-result.webp',
-        alt: 'A result: Harbor & Vine, with a map, directions and a "Nah, spin again" button',
+        alt: 'A result: Golden Lotus, with a map, directions, an Order button and a "Nah, spin again" button',
     },
     {
         src: '/nomwheel/7-themes.webp',
-        alt: 'The theme picker in Settings, with seven looks',
+        alt: 'The Looks screen, with the free originals and the optional packs of looks',
     },
 ];
 
@@ -62,9 +62,9 @@ const features = [
     },
     {
         icon: LayersIcon,
-        title: 'Seven looks',
+        title: '49 looks',
         description:
-            'From candy-bright Gumball to neon Night Market, each with light and dark mode. The app icon changes to match.',
+            'Seven free looks, from candy-bright Gumball to neon Night Market, plus seven optional packs of six more, bought once. Every look has light and dark mode, and the app icon changes to match.',
     },
     {
         icon: ShieldCheckIcon,

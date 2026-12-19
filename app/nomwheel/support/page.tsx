@@ -80,15 +80,23 @@ const categories = [
     },
     {
         icon: LayersIcon,
-        label: 'Themes and the app icon',
+        label: 'Looks and the app icon',
         faqs: [
             {
                 q: 'How do I change the look?',
-                a: 'Go to Settings › Theme and pick one of seven looks. Settings › Appearance switches between light, dark and your iPhone\'s setting.',
+                a: 'Go to Settings › Look and tap one of the 49 looks. Settings › Appearance switches between light, dark and your iPhone\'s setting.',
+            },
+            {
+                q: 'Are the extra looks free?',
+                a: 'The seven original looks are free. The other 42 come in seven packs of six, each a one-time purchase, and Nomwheel Plus unlocks every pack, including packs added later. Tap any look to try it on first. Nothing you need to decide where to eat is locked, and Family Sharing covers your partner too.',
+            },
+            {
+                q: 'How do I get my looks back on a new iPhone?',
+                a: 'Sign in with the same Apple Account, open Settings › Look and tap Restore purchases.',
             },
             {
                 q: 'Why did my app icon change, with a message from iOS?',
-                a: 'Each theme has a matching app icon. When you leave Settings after picking a new theme, Nomwheel switches the icon, and iOS always shows a short "You have changed the icon" message when an app does that. Tap OK to carry on.',
+                a: 'Each look has a matching app icon. When you leave Settings after picking a new look, Nomwheel switches the icon, and iOS always shows a short "You have changed the icon" message when an app does that. Tap OK to carry on.',
             },
         ],
     },

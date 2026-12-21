@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Fraunces } from 'next/font/google';
@@ -26,7 +27,17 @@ import {
     HeadphonesIcon,
     AppleGlyph,
 } from '@/components/icons';
-import { SUPPORT_EMAIL, APP_STORE_URL } from '@/lib/constants';
+import { SUPPORT_EMAIL, APP_STORE_URL, APP_DESCRIPTION } from '@/lib/constants';
+import { JsonLd, ojoHomeJsonLd, ojoPage } from '@/lib/seo';
+
+export const metadata: Metadata = ojoPage({
+    path: '/',
+    // Leads with the App Store name and the searches it answers ("outfit",
+    // "what to wear"); the tagline stays on the social card.
+    title: { absolute: 'OJO: Outfit Forecast — What to Wear for the Weather' },
+    socialTitle: 'OJO — Dress for the weather.',
+    description: APP_DESCRIPTION,
+});
 
 // App: fonts.hero — Fraunces SemiBold at optical size 72, for the hero heading
 // only. Loaded here rather than in the root layout so only Home preloads it.
@@ -161,6 +172,7 @@ const legalLinks = [
 export default function HomePage() {
     return (
         <div className={`min-h-screen ${fraunces.variable}`}>
+            <JsonLd data={ojoHomeJsonLd} />
             {/* ── HERO ── entrance is CSS (animate-rise), so no JS is needed to
                 paint it, and prefers-reduced-motion switches it off. */}
             <section className='relative pt-36 pb-24 px-6 overflow-hidden'>
@@ -182,7 +194,7 @@ export default function HomePage() {
                         className='animate-rise font-hero text-5xl md:text-7xl text-ink-primary text-shadow leading-[1.05] mb-6'
                         style={{ animationDelay: '0.1s' }}
                     >
-                        Dress for
+                        Dress for{' '}
                         <br />
                         the weather.
                     </h1>

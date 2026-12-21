@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ojoPage } from '@/lib/seo';
 import PageHeader from '@/components/PageHeader';
 import {
     SUPPORT_EMAIL,
@@ -8,10 +9,11 @@ import {
     WEBSITE_URL,
 } from '@/lib/constants';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = ojoPage({
+    path: '/privacy',
     title: 'Privacy Policy',
     description: `${APP_NAME}'s Privacy Policy — how we collect, use, and protect your personal data.`,
-};
+});
 
 export default function PrivacyPolicyPage() {
     return (

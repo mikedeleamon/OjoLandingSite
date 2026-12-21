@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { ojoPage } from "@/lib/seo";
 import PageHeader from "@/components/PageHeader";
 import { SUPPORT_EMAIL, APP_NAME, EFFECTIVE_DATE, COMPANY_NAME } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = ojoPage({
+  path: "/terms",
   title: "Terms of Service",
   description: `${APP_NAME}'s Terms of Service — the rules governing your use of the app and website.`,
-};
+});
 
 export default function TermsPage() {
   return (

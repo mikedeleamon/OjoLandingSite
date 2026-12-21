@@ -17,7 +17,8 @@ import { NOMWHEEL } from '@/lib/constants';
 export const metadata: Metadata = nomwheelPage({
     path: '/nomwheel/support',
     title: 'Support',
-    description: 'Answers to common questions about Nomwheel, plus how to reach us.',
+    description:
+        "Get help with Nomwheel: how the wheel picks, building tonight's wheel, adding spots, looks, the widget and Siri, and your data. Plus how to reach us.",
 });
 
 // Answers follow the Nomwheel product spec (docs/PRODUCT_SPEC.md in its repo).

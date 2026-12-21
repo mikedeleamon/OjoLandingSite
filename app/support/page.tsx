@@ -7,7 +7,8 @@ import { SUPPORT_EMAIL } from "@/lib/constants";
 export const metadata: Metadata = ojoPage({
   path: "/support",
   title: "Support",
-  description: "Answers to common questions about OJO, plus how to reach us.",
+  description:
+    "Help with OJO's outfit suggestions, weather, closets, TripFit, Siri and widgets, Ojo Pro and your account: common questions answered, plus how to reach us.",
 });
 
 const categories = [

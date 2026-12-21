@@ -7,7 +7,7 @@ import { SUPPORT_EMAIL, APP_NAME } from "@/lib/constants";
 export const metadata: Metadata = ojoPage({
   path: "/delete-account",
   title: "Delete Account",
-  description: `How to permanently delete your ${APP_NAME} account and all associated data.`,
+  description: `How to permanently delete your ${APP_NAME} account from the app, step by step, and what gets removed: your closets, outfit history, preferences and personal data.`,
 });
 
 const deletedItems = [

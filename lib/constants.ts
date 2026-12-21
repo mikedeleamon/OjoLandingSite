@@ -23,13 +23,14 @@ export const NAV_LINKS = [
 export const NOMWHEEL = {
   name: "Nomwheel",
   tagline: "Spin to pick where to eat.",
+  description:
+    'Nomwheel ends "where are we eating?" Save the places you love, spin the wheel, and let it decide. No account, no ads, no tracking.',
   /** Same studio inbox as OJO; the mail subject says which app it's about. */
   supportEmail: SUPPORT_EMAIL,
   /** Set to the App Store link once Nomwheel is live; until then the pages say "Coming soon". */
   appStoreUrl: null as string | null,
   /** Matches docs/app-store/privacy-policy.md in the Nomwheel repo. */
   privacyEffectiveDate: "December 18, 2026",
-  url: "https://ojoapp.io/nomwheel",
 };
 
 export const NOMWHEEL_LINKS = [

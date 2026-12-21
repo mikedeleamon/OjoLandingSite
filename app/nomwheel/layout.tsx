@@ -3,10 +3,10 @@ import { NOMWHEEL } from '@/lib/constants';
 
 // Nomwheel's section of the site: its own titles, description and icon, so a
 // shared link or a browser tab says Nomwheel rather than OJO. Everything else
-// (nav, footer, the live sky) comes from the root layout.
+// (nav, footer, the live sky) comes from the root layout. Each page sets its
+// own canonical and og:url through lib/seo's nomwheelPage.
 
-const description =
-    'Nomwheel ends "where are we eating?" Save the places you love, spin the wheel, and let it decide. No account, no ads, no tracking.';
+const description = NOMWHEEL.description;
 
 export const metadata: Metadata = {
     title: {
@@ -25,7 +25,6 @@ export const metadata: Metadata = {
     ],
     openGraph: {
         type: 'website',
-        url: NOMWHEEL.url,
         siteName: 'Ojo Studio',
         title: `${NOMWHEEL.name}: ${NOMWHEEL.tagline}`,
         description,

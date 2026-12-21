@@ -1,13 +1,15 @@
 import type { Metadata } from 'next';
+import { nomwheelPage } from '@/lib/seo';
 import NomwheelHeader from '@/components/NomwheelHeader';
 import NomwheelNav from '@/components/NomwheelNav';
 import { COMPANY_NAME, NOMWHEEL } from '@/lib/constants';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = nomwheelPage({
+    path: '/nomwheel/privacy',
     title: 'Privacy Policy',
     description:
         "Nomwheel's privacy policy: no accounts, no servers, no ads, no tracking. Your data stays on your iPhone.",
-};
+});
 
 // The text of docs/app-store/privacy-policy.md in the Nomwheel repo. Change
 // both together, and bump NOMWHEEL.privacyEffectiveDate in lib/constants.

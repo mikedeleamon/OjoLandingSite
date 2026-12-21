@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
+import { ojoPage } from "@/lib/seo";
 import { TrashIcon, ClockIcon, ShieldCheckIcon, AlertCircleIcon, CheckCircleIcon } from "@/components/icons";
 import PageHeader from "@/components/PageHeader";
 import { SUPPORT_EMAIL, APP_NAME } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = ojoPage({
+  path: "/delete-account",
   title: "Delete Account",
   description: `How to permanently delete your ${APP_NAME} account and all associated data.`,
-};
+});
 
 const deletedItems = [
   "Your email address and account credentials",

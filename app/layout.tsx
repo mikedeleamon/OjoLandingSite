@@ -7,6 +7,7 @@ import NomwheelFooter from '@/components/NomwheelFooter';
 import FooterSwitch from '@/components/FooterSwitch';
 import GradientBackground from '@/components/GradientBackground';
 import { APP_DESCRIPTION } from '@/lib/constants';
+import { SITE_URL } from '@/lib/seo';
 import { SKY_BOOT_SCRIPT } from '@/lib/skyBoot';
 
 // The app's three faces, from src/theme/tokens.ts:
@@ -42,37 +43,32 @@ const bricolage = Bricolage_Grotesque({
     preload: false,
 });
 
+// Defaults for every page, including the 404. Each page sets its own title,
+// description, canonical and social tags through lib/seo, so nothing here
+// names a page's URL: a page that forgot would otherwise claim to be the
+// homepage.
 export const metadata: Metadata = {
+    metadataBase: new URL(SITE_URL),
     title: {
         default: 'OJO — Dress for the weather.',
         template: '%s | OJO',
     },
     description: APP_DESCRIPTION,
-    keywords: [
-        'outfit planner',
-        'weather app',
-        'closet management',
-        'what to wear',
-        'outfit suggestions',
-        'wardrobe app',
-    ],
     authors: [{ name: 'OJO App' }],
     creator: 'OJO App',
-    metadataBase: new URL('https://ojoapp.io'),
     openGraph: {
         type: 'website',
         locale: 'en_US',
-        url: 'https://ojoapp.io',
+        siteName: 'OJO',
         title: 'OJO — Dress for the weather.',
         description:
             'Your weather-aware outfit companion. Smart outfit suggestions powered by your local forecast.',
-        siteName: 'OJO',
         images: [
             {
                 url: '/og-image.png',
                 width: 1200,
                 height: 630,
-                alt: 'OJO App',
+                alt: 'OJO: dress for the weather',
             },
         ],
     },
@@ -84,7 +80,10 @@ export const metadata: Metadata = {
         images: ['/og-image.png'],
     },
     icons: {
-        icon: [{ url: '/favicon-32.png', sizes: '32x32', type: 'image/png' }],
+        icon: [
+            { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' },
+            { url: '/favicon-48.png', sizes: '48x48', type: 'image/png' },
+        ],
         apple: [
             {
                 url: '/apple-touch-icon.png',

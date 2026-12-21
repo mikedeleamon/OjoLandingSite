@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { nomwheelPage } from '@/lib/seo';
 import {
     ChevronDownIcon,
     LayersIcon,
@@ -13,10 +14,11 @@ import NomwheelHeader from '@/components/NomwheelHeader';
 import NomwheelNav from '@/components/NomwheelNav';
 import { NOMWHEEL } from '@/lib/constants';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = nomwheelPage({
+    path: '/nomwheel/support',
     title: 'Support',
     description: 'Answers to common questions about Nomwheel, plus how to reach us.',
-};
+});
 
 // Answers follow the Nomwheel product spec (docs/PRODUCT_SPEC.md in its repo).
 const categories = [

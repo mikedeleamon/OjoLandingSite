@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
+import { ojoPage } from "@/lib/seo";
 import { ChevronDownIcon, MailIcon, CloudIcon, LockIcon, FolderIcon, CameraIcon, TrashIcon, ZapIcon, SuitcaseIcon, BellIcon, BarsIcon, MicIcon, SparkleIcon } from "@/components/icons";
 import PageHeader from "@/components/PageHeader";
 import { SUPPORT_EMAIL } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = ojoPage({
+  path: "/support",
   title: "Support",
   description: "Answers to common questions about OJO, plus how to reach us.",
-};
+});
 
 const categories = [
   {

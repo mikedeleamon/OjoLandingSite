@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import Reveal from '@/components/Reveal';
@@ -15,6 +16,14 @@ import {
     ZapIcon,
 } from '@/components/icons';
 import { NOMWHEEL } from '@/lib/constants';
+import { JsonLd, nomwheelJsonLd, nomwheelPage } from '@/lib/seo';
+
+export const metadata: Metadata = nomwheelPage({
+    path: '/nomwheel',
+    // Absolute, or the root layout's "%s | OJO" template would wrap it.
+    title: { absolute: `${NOMWHEEL.name}: ${NOMWHEEL.tagline}` },
+    description: NOMWHEEL.description,
+});
 
 // Overview for Nomwheel. Copy follows the App Store listing in the Nomwheel
 // repo (docs/app-store/listing.md); screenshots are that repo's store set,
@@ -127,6 +136,7 @@ function StoreButton() {
 export default function NomwheelPage() {
     return (
         <div className='min-h-screen'>
+            <JsonLd data={nomwheelJsonLd} />
             {/* ── HERO ── */}
             <section className='relative pt-36 pb-16 px-6 overflow-hidden'>
                 <div className='max-w-4xl mx-auto text-center'>
@@ -152,7 +162,7 @@ export default function NomwheelPage() {
                         className='animate-rise font-extrabold text-5xl md:text-8xl text-nw-ink tracking-tight leading-[0.95] mb-6'
                         style={{ animationDelay: '0.1s' }}
                     >
-                        Where are
+                        Where are{' '}
                         <br />
                         we eating?
                     </h1>

@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { MailIcon } from '@/components/icons';
-import { SUPPORT_EMAIL, APP_NAME, FOOTER_LEGAL_LINKS, APP_STORE_URL } from '@/lib/constants';
+import { AppleGlyph, MailIcon } from '@/components/icons';
+import { SUPPORT_EMAIL, COMPANY_NAME, FOOTER_LEGAL_LINKS, APP_STORE_URL } from '@/lib/constants';
 
 export default function Footer() {
     const year = new Date().getFullYear();
@@ -31,7 +31,7 @@ export default function Footer() {
                             rel='noopener noreferrer'
                             className='mt-4 inline-flex items-center gap-2 glass rounded-full px-3 py-1.5 hover:glass-strong transition-all duration-ojo'
                         >
-                            <span className='w-1.5 h-1.5 rounded-full bg-lime-400 animate-pulse-slow' />
+                            <AppleGlyph size={14} className='text-ink-primary' />
                             <span className='text-ink-muted text-xs font-medium'>
                                 Now on the App Store
                             </span>
@@ -85,7 +85,7 @@ export default function Footer() {
                 {/* Bottom bar */}
                 <div className='border-t border-glass-border pt-6 flex flex-col sm:flex-row items-center justify-between gap-2'>
                     <p className='text-ink-muted text-xs'>
-                        © {year} {APP_NAME}. All rights reserved.
+                        © {year} {COMPANY_NAME}. All rights reserved.
                     </p>
                     <p className='text-ink-muted text-xs'>
                         Built with <span aria-hidden='true'>☀</span> somewhere

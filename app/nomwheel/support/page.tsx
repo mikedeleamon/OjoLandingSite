@@ -91,7 +91,7 @@ const categories = [
             },
             {
                 q: 'Are the extra looks free?',
-                a: 'The seven original looks are free. The other 42 come in seven packs of six, each a one-time purchase, and Nomwheel Plus unlocks every pack, including packs added later. Tap any look to try it on first. Nothing you need to decide where to eat is locked, and Family Sharing covers your partner too.',
+                a: 'The seven original looks are free. The other 42 come in seven packs of six, each a one-time purchase, and All Looks unlocks every theme pack, including ones added later. Tap any look to try it on first. Nothing you need to decide where to eat is locked, and Family Sharing covers your partner too.',
             },
             {
                 q: 'How do I get my looks back on a new iPhone?',

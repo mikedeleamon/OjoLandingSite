@@ -30,7 +30,7 @@ export const NOMWHEEL = {
   /** Set to the App Store link once Nomwheel is live; until then the pages say "Coming soon". */
   appStoreUrl: null as string | null,
   /** Matches docs/app-store/privacy-policy.md in the Nomwheel repo. */
-  privacyEffectiveDate: "December 18, 2026",
+  privacyEffectiveDate: "December 23, 2026",
 };
 
 export const NOMWHEEL_LINKS = [

@@ -58,10 +58,10 @@ export default function NomwheelPrivacyPage() {
 
                     <h2>Purchases</h2>
                     <p>
-                        Extra theme packs and Nomwheel Plus are one-time purchases handled by
-                        Apple through the App Store. We don&rsquo;t receive your payment details,
-                        name or Apple Account. Your phone checks with Apple which looks you own;
-                        Nomwheel doesn&rsquo;t send purchase information anywhere else.
+                        Extra theme packs and All Looks (every theme pack) are one-time purchases
+                        handled by Apple through the App Store. We don&rsquo;t receive your payment
+                        details, name or Apple Account. Your phone checks with Apple which looks
+                        you own; Nomwheel doesn&rsquo;t send purchase information anywhere else.
                     </p>
 
                     <h2>Links to other apps</h2>
